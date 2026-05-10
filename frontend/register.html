@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Register</h2>
+    
+    <!-- FORM -->
+    <form id="registerForm">
+        <input type="text" id="username" placeholder="Username" required><br>
+        <input type="password" id="password" placeholder="Password" required><br>
+        
+        <button type="submit">Register</button>
+    </form>
+
+    <!-- MESSAGE -->
+    <p id="message"></p>
+</div>
+
+<script>
+document.getElementById("registerForm").addEventListener("submit", async function(e) {
+    e.preventDefault();
+
+    let username = document.getElementById("username").value;
+    let password = document.getElementById("password").value;
+
+    try {
+        let response = await fetch("http://localhost:8081/register", {  // ✅ FIXED PORT
+            method: "POST",
+            headers: {
+                "Content-Type": "application/x-www-form-urlencoded"
+            },
+            body: `username=${encodeURIComponent(username)}&password=${encodeURIComponent(password)}`
+        });
+
+        let result = await response.text();
+
+        document.getElementById("message").innerText = result;
+
+        // ✅ clear fields after submit (nice UX)
+        document.getElementById("username").value = "";
+        document.getElementById("password").value = "";
+
+    } catch (error) {
+        document.getElementById("message").innerText = "Server not running or connection failed";
+    }
+});
+</script>
+
+</body>
+</html>

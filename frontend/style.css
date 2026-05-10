@@ -1,0 +1,302 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+
+    background:
+    linear-gradient(135deg, #0f172a, #1e293b, #334155);
+
+    min-height: 100vh;
+    overflow-y: auto;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    padding: 40px 0;
+}
+
+/* MAIN CARD */
+.container {
+
+    width: 380px;
+
+    padding: 30px;
+
+    background: rgba(255,255,255,0.08);
+
+    backdrop-filter: blur(14px);
+
+    border: 1px solid rgba(255,255,255,0.15);
+
+    border-radius: 24px;
+
+    text-align: center;
+
+    color: white;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.35);
+
+    margin-bottom: 40px;
+}
+
+/* HEADING */
+h2 {
+
+    margin-bottom: 25px;
+
+    font-size: 32px;
+
+    color: white;
+
+    letter-spacing: 1px;
+}
+
+h3 {
+
+    margin-top: 35px;
+
+    margin-bottom: 20px;
+
+    font-size: 28px;
+
+    color: #f8fafc;
+}
+
+/* INPUTS */
+input {
+
+    width: 92%;
+
+    padding: 14px;
+
+    margin: 10px 0;
+
+    border: none;
+
+    border-radius: 14px;
+
+    outline: none;
+
+    font-size: 15px;
+
+    background: rgba(255,255,255,0.12);
+
+    color: white;
+
+    transition: 0.3s;
+
+    box-shadow:
+    inset 0 0 0 1px rgba(255,255,255,0.08);
+}
+
+input::placeholder {
+
+    color: #d1d5db;
+}
+
+input:focus {
+
+    transform: scale(1.02);
+
+    background: rgba(255,255,255,0.18);
+
+    box-shadow:
+    0 0 15px rgba(96,165,250,0.5);
+}
+
+/* MAIN BUTTON */
+button {
+
+    width: 95%;
+
+    padding: 14px;
+
+    margin-top: 12px;
+
+    border: none;
+
+    border-radius: 14px;
+
+    background:
+    linear-gradient(135deg, #3b82f6, #6366f1);
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+
+    transform: translateY(-2px) scale(1.02);
+
+    box-shadow:
+    0 10px 20px rgba(59,130,246,0.4);
+}
+
+/* SEARCH */
+.search-box {
+
+    margin-top: 20px;
+}
+
+/* PASSWORD CARD */
+.password-item {
+
+    margin-bottom: 18px;
+
+    padding: 20px;
+
+    border-radius: 20px;
+
+    list-style: none;
+
+    background:
+    rgba(255,255,255,0.10);
+
+    border:
+    1px solid rgba(255,255,255,0.12);
+
+    box-shadow:
+    0 8px 18px rgba(0,0,0,0.20);
+
+    transition: 0.3s;
+}
+
+.password-item:hover {
+
+    transform: translateY(-3px);
+
+    box-shadow:
+    0 12px 25px rgba(0,0,0,0.35);
+}
+
+/* TEXT INSIDE CARD */
+.password-item b {
+
+    color: #93c5fd;
+}
+
+.password-item {
+
+    font-size: 17px;
+
+    line-height: 1.7;
+}
+
+/* SMALL BUTTONS */
+.show-btn,
+.copy-btn,
+.edit-btn,
+.delete-btn {
+
+    width: 100%;
+
+    margin-top: 10px;
+
+    padding: 12px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    color: white;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+/* SHOW */
+.show-btn {
+
+    background:
+    linear-gradient(135deg, #22c55e, #16a34a);
+}
+
+.show-btn:hover {
+
+    box-shadow:
+    0 8px 18px rgba(34,197,94,0.45);
+}
+
+/* COPY */
+.copy-btn {
+
+    background:
+    linear-gradient(135deg, #0ea5e9, #2563eb);
+}
+
+.copy-btn:hover {
+
+    box-shadow:
+    0 8px 18px rgba(14,165,233,0.45);
+}
+
+/* EDIT */
+.edit-btn {
+
+    background:
+    linear-gradient(135deg, #f59e0b, #ea580c);
+}
+
+.edit-btn:hover {
+
+    box-shadow:
+    0 8px 18px rgba(245,158,11,0.45);
+}
+
+/* DELETE */
+.delete-btn {
+
+    background:
+    linear-gradient(135deg, #ef4444, #dc2626);
+}
+
+.delete-btn:hover {
+
+    box-shadow:
+    0 8px 18px rgba(239,68,68,0.45);
+}
+
+/* LOGOUT BUTTON */
+.logout-btn {
+
+    margin-top: 25px;
+
+    background:
+    linear-gradient(135deg, #8b5cf6, #7c3aed);
+}
+
+/* SCROLLBAR */
+::-webkit-scrollbar {
+
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+
+    background: #0f172a;
+}
+
+::-webkit-scrollbar-thumb {
+
+    background: #475569;
+
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+
+    background: #64748b;
+}
